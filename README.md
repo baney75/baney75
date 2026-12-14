@@ -6,6 +6,18 @@ I'm a biology and pre-med student at Gannon University in Erie, Pennsylvania. I 
 
 ### AI inference and model evaluation
 
+**[Project 90](https://dbaney.com/p90/)** · [Scoreboard](https://github.com/Students-of-Local/project-90/blob/main/docs/SCOREBOARD.md) · [Methodology](https://github.com/Students-of-Local/project-90/blob/main/METHODOLOGY.md)
+
+> My hypothesis is that 90% of repetitive tasks can be done by small models like LFM3 1.7B.
+
+LFM3-1.7B Q4_K_M · 106 certified skills · 1,240 of 11,013 tasks · December 14, 2026
+
+| Blind held-out trials | Bare model | Distilled skills with deterministic checks |
+| --- | ---: | ---: |
+| [Conventional commits](https://github.com/Students-of-Local/project-90/tree/main/results/conventional-commit) | 0/30 | 30/30 |
+| [Invoice extraction](https://github.com/Students-of-Local/project-90/tree/main/results/invoice-extract) | 12/30 | 30/30 |
+| All 106 certified skills | 173/12,672 | 12,672/12,672 |
+
 **[Sybil Solutions · Local AI Registry](https://github.com/sybil-solutions/local-ai-registry)** · 5 merged pull requests
 
 | Model | Hardware | Runtime | Decode |
@@ -16,7 +28,6 @@ I'm a biology and pre-med student at Gannon University in Erie, Pennsylvania. I 
 | [LFM2.5-2.6B](https://github.com/sybil-solutions/local-ai-registry/pull/357) | GTX 1650 SUPER 4 GB | vLLM · INT4 | 20.3 tok/s |
 | [Qwen3.5-9B](https://github.com/sybil-solutions/local-ai-registry/pull/362) | RTX 4080 Laptop 12 GB | TabbyAPI · EXL3 | 91.9 to 108.4 tok/s |
 
-- **[SeroSlop](https://github.com/baney75/SeroSlop)** · Browser-only scoring for signs of AI-generated images. [85.83% balanced accuracy on a fixed 1,200-image public panel, run offline with no network requests.](https://github.com/baney75/SeroSlop/tree/main/benchmark/evidence/bounty-proxy-m2-v1)
 - **[Silas](https://github.com/baney75/silas)** · Private on-device dictation for macOS, Windows and Linux. Tauri 2 (Rust core, TypeScript interface), Parakeet v3 speech model on transcribe.cpp
 - **[Aquinas](https://github.com/Students-of-Local/aquinas)** · 29 open-source AI skills for research, citations, grants, and Socratic study.
 
