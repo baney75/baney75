@@ -6,7 +6,7 @@ I'm a biology and pre-med student at Gannon University in Erie, Pennsylvania. I 
 
 ### AI inference and model evaluation
 
-**[Project 90](https://dbaney.com/p90/)** · [Scoreboard](https://github.com/Students-of-Local/project-90/blob/main/docs/SCOREBOARD.md) · [Methodology](https://github.com/Students-of-Local/project-90/blob/main/METHODOLOGY.md)
+**[Project 90](https://dbaney.com/p90/)** · [Held-out results by skill](https://dbaney.com/p90/#scores) · [Search tasks](https://dbaney.com/p90/#catalog)
 
 > My hypothesis is that 90% of repetitive tasks can be done by small models like LFM3 1.7B.
 
@@ -14,8 +14,8 @@ LFM3-1.7B Q4_K_M · 106 certified skills · 1,240 of 11,013 tasks · December 14
 
 | Blind held-out trials | Bare model | Distilled skills with deterministic checks |
 | --- | ---: | ---: |
-| [Conventional commits](https://github.com/Students-of-Local/project-90/tree/main/results/conventional-commit) | 0/30 | 30/30 |
-| [Invoice extraction](https://github.com/Students-of-Local/project-90/tree/main/results/invoice-extract) | 12/30 | 30/30 |
+| [Conventional commits](https://dbaney.com/p90/#score-conventional-commit) | 0/30 | 30/30 |
+| [Invoice extraction](https://dbaney.com/p90/#score-invoice-extract) | 12/30 | 30/30 |
 | All 106 certified skills | 173/12,672 | 12,672/12,672 |
 
 **[Sybil Solutions · Local AI Registry](https://github.com/sybil-solutions/local-ai-registry)** · 5 merged pull requests
