@@ -12,9 +12,42 @@ I'm a B.S. Biology (Pre-Med, LECOM Early Acceptance Track) student at Gannon Uni
 
 ### Featured work
 
-- **[Project 90](https://github.com/Students-of-Local/project-90)** ([Live directory](https://dbaney.com/p90/)): Skill distillation with deterministic checks for small (`<=3B`) local models, evaluated with blind held-out A/B trials. [621 certified skills](https://github.com/Students-of-Local/project-90/blob/569e376768091006a9517cc4702d3e053f5e6a89/docs/SCOREBOARD.md) covering **11,021 of 11,048 workflows** across 74 domains. **25,260 unique held-out cases** across three seeds, with **0 failures in 75,780 runs**.
-- **[Local Studio](https://github.com/Students-of-Local/local-studio)** · [Magnus search (`lss`)](https://github.com/Students-of-Local/magnus) · [Local Studio Use (`lsu`)](https://github.com/Students-of-Local/local-studio-use) · [Browser and desktop setup](https://dbaney.com/projects/local-studio-use/docs/)
-- **[Students of Local](https://github.com/Students-of-Local)** · [Six Saint skill suites](https://dbaney.com/projects/#saints)
+#### [Project 90](https://github.com/Students-of-Local/project-90)
+
+[Live directory](https://dbaney.com/p90/) · [December 2026 scoreboard](https://github.com/Students-of-Local/project-90/blob/569e376768091006a9517cc4702d3e053f5e6a89/docs/SCOREBOARD.md)
+
+Skill distillation with deterministic checks for small (`<=3B`) local models, evaluated with blind held-out A/B trials.
+
+| Measure | Result |
+| --- | ---: |
+| Certified skills | 621 |
+| Verified workflows | 11,021 of 11,048 |
+| Domains | 74 |
+| Unique held-out cases | 25,260 |
+| Runs across three seeds | 75,780 |
+| Failed runs | 0 |
+
+#### [Students of Local](https://github.com/Students-of-Local)
+
+| Tool | Guide |
+| --- | --- |
+| [Local Studio](https://github.com/Students-of-Local/local-studio) | [Mac and Linux](https://github.com/Students-of-Local/local-studio/tree/main/docs/users) |
+| [Magnus](https://github.com/Students-of-Local/magnus) | [Search with `lss`](https://dbaney.com/projects/magnus/docs/) |
+| [Local Studio Use](https://github.com/Students-of-Local/local-studio-use) | [Browser and desktop setup](https://dbaney.com/projects/local-studio-use/docs/) |
+
+[Six Saint skill suites](https://dbaney.com/projects/#saints)
+
+| Repository | Setup guide |
+| --- | --- |
+| [Aquinas](https://github.com/Students-of-Local/aquinas) | [Academic research](https://dbaney.com/aquinas/docs/) |
+| [Hildegard](https://github.com/Students-of-Local/hildegard) | [Creative work](https://dbaney.com/projects/hildegard/docs/) |
+| [Kolbe](https://github.com/Students-of-Local/kolbe) | [Software and AI](https://dbaney.com/projects/kolbe/docs/) |
+| [Dunstan](https://github.com/Students-of-Local/dunstan) | [Hardware and CAD](https://dbaney.com/projects/dunstan/docs/) |
+| [Ivo](https://github.com/Students-of-Local/ivo) | [Business and law](https://dbaney.com/projects/ivo/docs/) |
+| [Albertus](https://github.com/Students-of-Local/albertus) | [Science](https://dbaney.com/projects/albertus/docs/) |
+
+#### Apps and tools
+
 - **[GeneMachine](https://github.com/baney75/GeneMachine)** ([Open app](https://dbaney.com/genemachine/)): Free pharmacogenomics guide covering 9 CPIC Level A gene-medicine pairs, printable appointment worksheets, and a local Web Worker check for SLCO1B1 rs4149056 with zero uploads, storage, or analytics (**49 unit tests** plus Chromium and WebKit browser suites).
 - **[Aquinas](https://github.com/Students-of-Local/aquinas)** ([Docs](https://dbaney.com/aquinas/)): **29 open-source AI skills** and deterministic Python checkers for academic research, citations, scholarly writing, grants, and Socratic study (successor to Myelinate).
 - **[MarshallCam](https://github.com/baney75/marshallcam)**: Self-hosted two-way video intercom (Node/TypeScript + LiveKit WebRTC + Safari kiosk Web App + phone PWA) with HMAC-signed tokens, one-command macOS installation, reboot-safe LaunchAgents, and 40 automated tests.
