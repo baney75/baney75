@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Donovan Baney. Biology and pre-med, Gannon University." width="100%">
 
-I'm a B.S. Biology (Pre-Med, LECOM Early Acceptance Track) student at Gannon University (**GPA 3.96**, Dean's List), building and evaluating privacy-first local AI systems and practical tools for healthcare and learning. Read my full background at **[dbaney.com](https://dbaney.com)** or view my **[resume](https://dbaney.com/resume.html)**.
+I'm a B.S. Biology (Pre-Med, LECOM Early Acceptance Track) student at Gannon University (**GPA: 3.91**, Dean's List), building and evaluating privacy-first local AI systems and practical tools for healthcare and learning. Read my full background at **[dbaney.com](https://dbaney.com)** or view my **[resume](https://dbaney.com/resume.html)**.
 
 ### Experience and highlights
 
@@ -12,7 +12,9 @@ I'm a B.S. Biology (Pre-Med, LECOM Early Acceptance Track) student at Gannon Uni
 
 ### Featured work
 
-- **[Project 90](https://github.com/Students-of-Local/project-90)** ([Live directory](https://dbaney.com/p90/)): Skill distillation with deterministic checks for small (`<=3B`) local models, evaluated with blind held-out A/B trials. On **`LFM3-1.7B` Q4_K_M (1.1 GB)**: **186 certified skills** covering **2,531 of 11,020 cataloged tasks** across 73 domains, lifting blind held-out pass rate from **173/22,788 (0.76%) bare** to **22,788/22,788 (100%, 0 failures) distilled** (including invoice extraction **12/30 -> 30/30** and conventional commits **0/30 -> 30/30**).
+- **[Project 90](https://github.com/Students-of-Local/project-90)** ([Live directory](https://dbaney.com/p90/)): Skill distillation with deterministic checks for small (`<=3B`) local models, evaluated with blind held-out A/B trials. [621 certified skills](https://github.com/Students-of-Local/project-90/blob/569e376768091006a9517cc4702d3e053f5e6a89/docs/SCOREBOARD.md) covering **11,021 of 11,048 workflows** across 74 domains. **25,260 unique held-out cases** across three seeds, with **0 failures in 75,780 runs**.
+- **[Local Studio](https://github.com/Students-of-Local/local-studio)** · [Magnus search (`lss`)](https://github.com/Students-of-Local/magnus) · [Local Studio Use (`lsu`)](https://github.com/Students-of-Local/local-studio-use) · [Browser and desktop setup](https://dbaney.com/projects/local-studio-use/docs/)
+- **[Students of Local](https://github.com/Students-of-Local)** · [Six Saint skill suites](https://dbaney.com/projects/#saints)
 - **[GeneMachine](https://github.com/baney75/GeneMachine)** ([Open app](https://dbaney.com/genemachine/)): Free pharmacogenomics guide covering 9 CPIC Level A gene-medicine pairs, printable appointment worksheets, and a local Web Worker check for SLCO1B1 rs4149056 with zero uploads, storage, or analytics (**49 unit tests** plus Chromium and WebKit browser suites).
 - **[Aquinas](https://github.com/Students-of-Local/aquinas)** ([Docs](https://dbaney.com/aquinas/)): **29 open-source AI skills** and deterministic Python checkers for academic research, citations, scholarly writing, grants, and Socratic study (successor to Myelinate).
 - **[MarshallCam](https://github.com/baney75/marshallcam)**: Self-hosted two-way video intercom (Node/TypeScript + LiveKit WebRTC + Safari kiosk Web App + phone PWA) with HMAC-signed tokens, one-command macOS installation, reboot-safe LaunchAgents, and 40 automated tests.
